@@ -1,0 +1,41 @@
+<!-- title: Quick start – {{NAME}} | description: Install {{NAME}} in Figma, create print pages with bleed, check images and export a PDF/X-4 in CMYK. -->
+<main class="wrap narrow doc">
+  <h1>Quick start</h1>
+  <p>Five steps from a Figma frame to a print-ready PDF.</p>
+
+  <h2>1. Install</h2>
+  <p>Open the plugin page in the Figma Community ({{COMMUNITY_LINK}}) and click <strong>Open in…</strong> or <strong>Save</strong>. In a Figma design file, start it from the menu <strong>Plugins → {{NAME}}</strong>. The plugin runs in Figma Desktop and in Figma in the browser.</p>
+  <p>On first start a short notice asks you to confirm that you check every PDF before printing.</p>
+
+  <h2>2. Create pages (optional)</h2>
+  <ol>
+    <li>Open <strong>Create</strong> and pick a format, for example A4 or US Letter. Type in the search field to find it.</li>
+    <li>Turn on <strong>Bleed</strong> (3 mm is common) and, if your printer wants them, <strong>Crop marks</strong>.</li>
+    <li>Click <strong>Create page</strong>. Each page gets a locked slice named “Trimbox” that marks the final size.</li>
+  </ol>
+  <p>Pages you already have work too: {{NAME}} reads a slice named “Trimbox” or red bleed grids, otherwise the frame size is the final size.</p>
+
+  <h2>3. Check</h2>
+  <ol>
+    <li>Select frames or layers and open <strong>Check</strong>.</li>
+    <li><strong>Size</strong> shows final size and bleed. <strong>Image resolution</strong> shows the effective dpi of every image fill; aim for 300 dpi.</li>
+    <li><strong>Print check</strong> lists images below 150 dpi, above 600 dpi, stacked image fills and heavily cropped images.</li>
+  </ol>
+
+  <h2>4. Export</h2>
+  <ol>
+    <li>Select the frames to export. Each frame becomes one page.</li>
+    <li>Open <strong>Export</strong> and choose a preset, for example <strong>CMYK Europe (FOGRA59)</strong>. Ask your print shop which profile they want.</li>
+    <li>Click <strong>Export</strong>. The PDF is saved through your browser’s or Figma’s download dialog; the report shows what was set to pure black and which black areas stayed four-color.</li>
+  </ol>
+  <p>Profiles that are not built in can be loaded from an .icc file you download from the publisher (see <a href="licenses">Licenses</a>).</p>
+
+  <h2>5. Before printing</h2>
+  <ul>
+    <li>Open the PDF in a viewer with output preview (for example Adobe Acrobat) and check colors, black and page boxes.</li>
+    <li>Ask your print shop for a proof before the run is printed.</li>
+  </ul>
+
+  <h2>Questions and ideas</h2>
+  <p>Use <strong>Feedback</strong> in the plugin. It copies a diagnostic line (version, Figma Desktop or browser, your last export settings, no document content) and opens the <a href="{{FEEDBACK_URL}}" rel="noopener">feedback form</a>. Paste the line into “Message” and enter the version under “Plugin version”. Planned work is on the <a href="{{ROADMAP_URL}}" rel="noopener">roadmap</a>.</p>
+</main>

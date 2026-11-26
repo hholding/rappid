@@ -1,0 +1,10 @@
+node_modules/
+out/
+dist/
+profiles/
+
+# Private Testdaten, Referenzen und interne Unterlagen (nicht öffentlich)
+private/
+
+# Lokale Verknüpfung mit dem Vercel-Projekt
+.vercel/

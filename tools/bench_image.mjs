@@ -1,0 +1,20 @@
+// Lastprobe: großes RGB-Bild -> CMYK (lcms 8 Bit) -> CMYK-JPEG (mupdf). Zeit und WASM-Speicher.
+import fs from 'node:fs';
+import * as mupdf from 'mupdf';
+import { instantiate } from 'lcms-wasm';
+import { createCms } from '../src/convert/cms.js';
+const [w, h] = [+(process.argv[2] || 4000), +(process.argv[3] || 3200)];
+const lcms = await instantiate();
+const cms = createCms(lcms, new Uint8Array(fs.readFileSync('profiles/eciCMYK_v2.icc')));
+const rgb = new Uint8Array(w * h * 3);
+for (let i = 0; i < rgb.length; i++) rgb[i] = (i * 2654435761 >>> 24) ^ (i / 3000 & 255);
+const t0 = performance.now();
+const cmyk = cms.source(null).convertPixels8(rgb, w * h);
+const t1 = performance.now();
+const pix = new mupdf.Pixmap(mupdf.ColorSpace.DeviceCMYK, [0, 0, w, h], false);
+pix.getPixels().set(cmyk);
+const jpg = pix.asJPEG(95, false);
+const t2 = performance.now();
+pix.destroy();
+const lcmsMem = lcms.HEAPU8 ? lcms.HEAPU8.length : 0;
+console.log(`${w}x${h}: Farbrechnung ${Math.round(t1 - t0)} ms, JPEG ${Math.round(t2 - t1)} ms, JPEG ${(jpg.length / 1e6).toFixed(1)} MB, lcms-Heap ${(lcmsMem / 1e6).toFixed(0)} MB`);

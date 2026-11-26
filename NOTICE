@@ -1,0 +1,70 @@
+rappid
+Copyright (C) 2026 Haas Holding UG (haftungsbeschränkt), Borna, Germany
+
+This program is free software: you can redistribute it and/or modify it under the terms of the
+GNU Affero General Public License as published by the Free Software Foundation, either version 3
+of the License, or (at your option) any later version. See the file LICENSE.
+
+This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without
+even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+The built plugin (dist/) bundles the third-party components listed below.
+
+--------------------------------------------------------------------------------------------------
+MuPDF (mupdf.js, npm package "mupdf")
+Copyright (C) Artifex Software, Inc.
+License: GNU Affero General Public License v3.0 or later (see LICENSE)
+https://mupdf.com · source: https://cgit.ghostscript.com/mupdf.git/
+
+--------------------------------------------------------------------------------------------------
+Little CMS 2 (compiled to WebAssembly in the npm package "lcms-wasm")
+Copyright (c) 1998-2023 Marti Maria Saguer
+lcms-wasm: Copyright (c) 2024 Matt DesLauriers
+License: MIT
+
+  Permission is hereby granted, free of charge, to any person obtaining a copy of this software
+  and associated documentation files (the "Software"), to deal in the Software without
+  restriction, including without limitation the rights to use, copy, modify, merge, publish,
+  distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the
+  Software is furnished to do so, subject to the following conditions:
+
+  The above copyright notice and this permission notice shall be included in all copies or
+  substantial portions of the Software.
+
+  THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING
+  BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+  NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM,
+  DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+  OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+--------------------------------------------------------------------------------------------------
+fflate
+Copyright (c) 2026 Arjun Barrett
+License: MIT (same terms as above)
+
+--------------------------------------------------------------------------------------------------
+Platypi (typeface; assets/fonts/Platypi-latin.woff2, used in the plugin and on the website)
+Copyright 2024 The Platypi Project Authors (https://github.com/d-sargent/platypi)
+License: SIL Open Font License, Version 1.1 (see assets/fonts/OFL.txt)
+
+--------------------------------------------------------------------------------------------------
+ICC color profiles bundled in the built plugin (not part of this repository; fetched with
+"npm run profiles" and included unmodified)
+
+  eciCMYK_v2.icc
+    European Color Initiative (ECI), https://www.eci.org
+    No license text on the download page; copyright notice in the profile.
+  GRACoL2013_CRPC6.icc
+    Idealliance, via the ICC Profile Registry (https://www.color.org): "may be used, embedded,
+    exchanged, and shared without restriction. It may not be altered, or sold".
+  JapanColor2011Coated.icc
+    Japan Printing Machinery Manufacturers Association, via the ICC Profile Registry: "may be used,
+    embedded, exchanged, and shared without restriction. However, it may not be altered, or sold".
+  default_gray.icc (Artifex sGray)
+    Artifex Software, part of GPL Ghostscript, GNU Affero General Public License v3.0.
+
+Test-only profile (not bundled): srgb.icc (Artifex, part of GPL Ghostscript, AGPL-3.0).
+
+--------------------------------------------------------------------------------------------------
+Figma is a trademark of Figma, Inc. rappid is an independent product and is not affiliated with,
+sponsored or endorsed by Figma, Inc.

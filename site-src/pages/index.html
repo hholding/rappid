@@ -1,0 +1,51 @@
+<!-- title: {{NAME}} – print-ready PDFs from Figma | description: {{NAME}} is a free Figma plugin that turns frames into print-ready PDF/X-4 files in CMYK or grayscale, converted on your computer. -->
+<main>
+  <section class="wrap hero">
+    <div>
+      <h1>Print-ready PDFs from Figma.</h1>
+      <p class="lede">{{NAME}} turns your frames into PDF/X-4 files in CMYK or grayscale, with trim and bleed boxes, converted on your own computer.</p>
+      <div class="actions">
+        {{COMMUNITY_BUTTON}}
+        <a class="btn" href="quick-start">Quick start</a>
+      </div>
+      <p class="meta">Free Figma plugin. No account, no paid features. Open source (AGPL-3.0).</p>
+    </div>
+    <div class="shot"><picture><source srcset="images/export-light.png" media="(prefers-color-scheme: light)"><img src="images/export.png" width="1120" height="1360" alt="{{NAME}} export view with the preset CMYK Europe (FOGRA59) selected"></picture></div>
+  </section>
+
+  <section class="wrap">
+    <div class="reasons">
+      <div class="card">
+        <div class="kicker">Local</div>
+        <h3>Runs on your computer</h3>
+        <p>The conversion happens inside the plugin window. Your designs are not uploaded anywhere, and the plugin does not use the network.</p>
+      </div>
+      <div class="card">
+        <div class="kicker">Black</div>
+        <h3>Pure black for text</h3>
+        <p>Text, fine strokes and crop marks come out as 0/0/0/100. Large black areas stay rich black, and the report names those layers.</p>
+      </div>
+      <div class="card">
+        <div class="kicker">Fast</div>
+        <h3>Seconds, not minutes</h3>
+        <p>A typical page converts in one to two seconds; simple pages are faster. Many frames go into one PDF, or one file per frame in a ZIP.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <h2>What it does</h2>
+    <div class="features">
+      <div class="card"><h3>Create</h3><p>Pages in print size with margins, bleed and crop marks. Each page gets a locked “Trimbox” slice for the final size.</p></div>
+      <div class="card"><h3>Check</h3><p>Final size and bleed in mm, inches and px, the effective resolution of every image, and a print check for low resolution, stacked fills and heavy crops.</p></div>
+      <div class="card"><h3>Export</h3><p>PDF/X-4 with an embedded output profile, TrimBox and BleedBox, optional downsampling. Built-in profiles: FOGRA59, GRACoL 2013, Japan Color 2011 and sGray; other profiles can be loaded from an .icc file.</p></div>
+      <div class="card"><h3>Colors</h3><p>Fixed CMYK values for individual RGB colors, for brand colors or a defined black.</p></div>
+    </div>
+    <div class="gallery">
+      <figure><div class="shot"><img src="images/export-done.png" width="1120" height="1360" alt="Export finished, with a report of pure black objects and the profile used" loading="lazy"></div><figcaption>Every export comes with a short report.</figcaption></figure>
+      <figure><div class="shot"><img src="images/create.png" width="1120" height="1360" alt="Create view with A4 size, bleed and crop marks" loading="lazy"></div><figcaption>Pages in print size, with bleed and crop marks.</figcaption></figure>
+      <figure><div class="shot"><img src="images/check.png" width="1120" height="1360" alt="Print check with a warning for a low-resolution image" loading="lazy"></div><figcaption>The print check finds low-resolution images.</figcaption></figure>
+    </div>
+    <p>Before printing, always check the PDF and ask your print shop for a proof. See the <a href="disclaimer">disclaimer</a>.</p>
+  </section>
+</main>

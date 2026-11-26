@@ -1,0 +1,30 @@
+<!-- title: Licenses – {{NAME}} | description: License of {{NAME}} (AGPL-3.0) and third-party components: MuPDF, LittleCMS, fflate, Platypi and ICC color profiles. -->
+<main class="wrap narrow doc">
+  <h1>Licenses</h1>
+  <p class="updated">Version {{VERSION}} · Last updated: {{UPDATED}}</p>
+
+  <h2>{{NAME}}</h2>
+  <p>{{NAME}} is free software, licensed under the <a href="https://www.gnu.org/licenses/agpl-3.0.html" rel="noopener">GNU Affero General Public License, version 3</a> (AGPL-3.0). {{SOURCE_SENTENCE}} Copyright © {{YEAR}} {{COMPANY_NAME}}.</p>
+
+  <h2>Third-party software in the plugin</h2>
+  <div class="table-wrap"><table>
+    <tr><th>Component</th><th>Use</th><th>License</th></tr>
+    <tr><td>MuPDF {{MUPDF_VERSION}} (mupdf.js), © Artifex Software, Inc.</td><td>Reading and writing PDF</td><td><a href="https://www.gnu.org/licenses/agpl-3.0.html" rel="noopener">AGPL-3.0-or-later</a> · <a href="https://mupdf.com" rel="noopener">mupdf.com</a></td></tr>
+    <tr><td>Little CMS 2 (via lcms-wasm {{LCMS_VERSION}}), © Marti Maria Saguer; lcms-wasm © Matt DesLauriers</td><td>Color conversion with ICC profiles</td><td>MIT · <a href="https://www.littlecms.com" rel="noopener">littlecms.com</a></td></tr>
+    <tr><td>fflate {{FFLATE_VERSION}}, © Arjun Barrett</td><td>ZIP and compression</td><td>MIT</td></tr>
+    <tr><td>Platypi, © The Platypi Project Authors</td><td>Typeface of headings and the word mark</td><td>SIL Open Font License 1.1</td></tr>
+  </table></div>
+  <p>The full license texts ship with the source code (files <code>LICENSE</code> and <code>NOTICE</code>).</p>
+
+  <h2>Color profiles</h2>
+  <p>Built into the plugin, unmodified:</p>
+  <div class="table-wrap"><table>
+    <tr><th>Profile</th><th>Publisher and source</th><th>Terms</th></tr>
+{{PROFILES_BUNDLED}}
+  </table></div>
+  <p>Not built in. You can download these from the publisher and load the .icc file in the plugin (Export → ICC profile → Load profile from file):</p>
+  <div class="table-wrap"><table>
+    <tr><th>Profile</th><th>Where to get it</th></tr>
+{{PROFILES_OTHER}}
+  </table></div>
+</main>

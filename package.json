@@ -1,0 +1,35 @@
+{
+  "name": "rappid",
+  "version": "1.0.0",
+  "description": "Print-ready PDF/X-4 from Figma, converted locally to CMYK or grayscale",
+  "scripts": {
+    "test": "node --expose-gc --test --test-concurrency=1 \"test/*.test.mjs\"",
+    "test:quick": "set HAAS_QUICK=1&& node --expose-gc --test --test-concurrency=1 \"test/*.test.mjs\"",
+    "build": "node scripts/build-plugin.mjs",
+    "build:dev": "node scripts/build-plugin.mjs --selftest",
+    "test:browser": "node scripts/build-plugin.mjs && node test/browser/plugin.mjs",
+    "profiles": "node scripts/fetch-profiles.mjs",
+    "check:eci": "node scripts/check-eci-cors.mjs",
+    "loadtime": "node test/browser/loadtime.mjs",
+    "site": "node scripts/build-site.mjs",
+    "screenshots": "node scripts/screenshots.mjs",
+    "publishing": "node scripts/build-publishing.mjs",
+    "test:private": "node --expose-gc --test --test-concurrency=1 \"private/test/*.test.mjs\"",
+    "docs": "node scripts/build-docs.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "AGPL-3.0-or-later",
+  "type": "module",
+  "dependencies": {
+    "fflate": "^0.8.3",
+    "lcms-wasm": "^1.0.5",
+    "mupdf": "^1.28.6"
+  },
+  "private": true,
+  "devDependencies": {
+    "esbuild": "^0.25.12",
+    "jpeg-js": "^0.4.4",
+    "puppeteer-core": "^24.43.1"
+  }
+}

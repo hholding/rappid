@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{TITLE}}</title>
+<meta name="description" content="{{DESCRIPTION}}">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./" aria-label="{{NAME}} home">{{WORDMARK}}</a>
+    <nav class="main" aria-label="Main">
+      <a href="./"{{CUR_index}}>Home</a>
+      <a href="quick-start"{{CUR_quick-start}}>Quick start</a>
+      <a href="{{ROADMAP_URL}}" rel="noopener">Roadmap</a>
+      <a href="{{FEEDBACK_URL}}" rel="noopener">Feedback</a>
+    </nav>
+  </div>
+</header>
+{{CONTENT}}
+<footer class="foot">
+  <div class="wrap">
+    <span>© {{YEAR}} {{COMPANY_NAME}}</span>
+    <nav aria-label="Legal">
+      <a href="disclaimer">Disclaimer and terms</a>
+      <a href="privacy">Privacy</a>
+      <a href="licenses">Licenses</a>
+      <a href="legal">Legal notice</a>
+      {{SOURCE_LINK}}
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

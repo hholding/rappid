@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>rappid – print-ready PDFs from Figma</title>
+<meta name="description" content="rappid is a free Figma plugin that turns frames into print-ready PDF/X-4 files in CMYK or grayscale, converted on your computer.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./" aria-label="rappid home"><svg viewBox="0 0 1223 413" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="rappid">
+<path d="M273.583 338V333.5L299.083 311L294.283 319.4V222.5L307.183 242.9L272.683 213.5V208.1L322.783 190.1H330.583L328.783 220.4H330.883V319.7L326.383 311.3L360.583 333.5V338H273.583ZM327.883 239.9L326.383 220.4H330.283C335.883 210.2 343.083 202.2 351.883 196.4C360.683 190.6 369.783 187.7 379.183 187.7C386.783 187.7 393.783 189 400.183 191.6L381.583 241.4H375.283L345.883 210.8L374.683 218C364.283 218 354.983 220 346.783 224C338.583 227.8 332.283 233.1 327.883 239.9ZM519.704 341.6L510.404 318.5H507.104V245.3C507.104 232.5 504.204 222.8 498.404 216.2C492.604 209.4 484.104 206 472.904 206C466.904 206 461.104 207.3 455.505 209.9C450.104 212.5 445.704 216.1 442.304 220.7L443.505 194.6H469.604L435.704 239.3H429.404L413.204 202.4C418.204 199.4 424.204 196.8 431.204 194.6C438.204 192.4 445.604 190.7 453.404 189.5C461.204 188.3 469.005 187.7 476.805 187.7C499.005 187.7 515.704 192.1 526.905 200.9C538.305 209.7 544.005 222.9 544.005 240.5V311L531.405 291.8L562.905 317.6V323L526.004 341.6H519.704ZM454.304 341.9C441.304 341.9 430.604 338.3 422.204 331.1C413.804 323.7 409.604 314.1 409.604 302.3C409.604 275.7 430.904 258.7 473.505 251.3L516.404 244.1V258.2L487.305 265.1C472.904 268.7 462.704 272.8 456.704 277.4C450.704 281.8 447.704 287.9 447.704 295.7C447.704 302.5 449.804 307.8 454.004 311.6C458.204 315.2 464.005 317 471.404 317C487.604 317 501.005 311.7 511.604 301.1V318.5H507.704C500.505 326.5 492.505 332.4 483.704 336.2C475.104 340 465.304 341.9 454.304 341.9ZM660.876 341.9C642.876 341.9 628.376 337.7 617.376 329.3V301.4C622.376 309.2 628.476 315.1 635.676 319.1C642.876 322.9 651.176 324.8 660.576 324.8C669.576 324.8 677.376 322.4 683.976 317.6C690.576 312.8 695.676 306.1 699.276 297.5C702.876 288.9 704.676 278.6 704.676 266.6C704.676 249.8 701.276 236.8 694.476 227.6C687.676 218.2 678.176 213.5 665.976 213.5C658.176 213.5 651.076 215.1 644.676 218.3C638.476 221.3 632.476 226 626.676 232.4V213.8H630.576C636.576 205.8 644.076 199.5 653.076 194.9C662.076 190.1 671.276 187.7 680.676 187.7C693.476 187.7 704.476 190.7 713.676 196.7C723.076 202.5 730.276 210.8 735.276 221.6C740.476 232.2 743.076 244.7 743.076 259.1C743.076 275.3 739.576 289.7 732.576 302.3C725.576 314.7 715.876 324.4 703.476 331.4C691.276 338.4 677.076 341.9 660.876 341.9ZM573.876 408.5V404L599.376 381.5L594.576 389.9V222.2L607.476 242.9L572.976 213.5V208.1L623.076 190.1H630.876L629.076 213.8H631.176V390.5L626.676 382.7L658.776 404V408.5H573.876ZM851.012 341.9C833.012 341.9 818.512 337.7 807.512 329.3V301.4C812.512 309.2 818.612 315.1 825.812 319.1C833.012 322.9 841.312 324.8 850.712 324.8C859.712 324.8 867.512 322.4 874.112 317.6C880.712 312.8 885.812 306.1 889.412 297.5C893.012 288.9 894.812 278.6 894.812 266.6C894.812 249.8 891.412 236.8 884.612 227.6C877.812 218.2 868.312 213.5 856.112 213.5C848.312 213.5 841.212 215.1 834.812 218.3C828.612 221.3 822.612 226 816.812 232.4V213.8H820.712C826.712 205.8 834.212 199.5 843.212 194.9C852.212 190.1 861.412 187.7 870.812 187.7C883.612 187.7 894.612 190.7 903.812 196.7C913.212 202.5 920.412 210.8 925.412 221.6C930.612 232.2 933.212 244.7 933.212 259.1C933.212 275.3 929.712 289.7 922.712 302.3C915.712 314.7 906.012 324.4 893.612 331.4C881.412 338.4 867.212 341.9 851.012 341.9ZM764.012 408.5V404L789.512 381.5L784.712 389.9V222.2L797.612 242.9L763.112 213.5V208.1L813.212 190.1H821.012L819.212 213.8H821.312V390.5L816.812 382.7L848.912 404V408.5H764.012ZM955.028 338V333.5L980.528 311L975.728 319.4V221.9L988.628 242.6L954.128 213.5V208.1L1004.53 190.1H1012.33V319.7L1007.83 311.3L1033.03 333.5V338H955.028ZM994.628 169.7C987.228 169.7 981.128 167.5 976.328 163.1C971.728 158.7 969.428 153.1 969.428 146.3C969.428 139.3 971.728 133.7 976.328 129.5C981.128 125.1 987.228 122.9 994.628 122.9C1002.23 122.9 1008.33 125.1 1012.93 129.5C1017.53 133.9 1019.83 139.5 1019.83 146.3C1019.83 153.1 1017.53 158.7 1012.93 163.1C1008.33 167.5 1002.23 169.7 994.628 169.7ZM1173.32 341.6L1164.32 316.1H1161.02V140.6L1173.92 161.6L1139.72 132.8V127.4L1189.82 108.5H1197.92V311L1185.32 291.8L1216.82 317.6V323L1179.62 341.6H1173.32ZM1111.52 341.9C1099.12 341.9 1088.22 339 1078.82 333.2C1069.42 327.2 1062.12 318.9 1056.92 308.3C1051.72 297.5 1049.12 285 1049.12 270.8C1049.12 254.6 1052.62 240.3 1059.62 227.9C1066.62 215.3 1076.32 205.5 1088.72 198.5C1101.12 191.3 1115.32 187.7 1131.32 187.7C1149.32 187.7 1163.92 191.9 1175.12 200.3V228.5C1169.92 220.7 1163.72 214.9 1156.52 211.1C1149.32 207.1 1141.02 205.1 1131.62 205.1C1122.82 205.1 1115.12 207.5 1108.52 212.3C1101.92 216.9 1096.72 223.6 1092.92 232.4C1089.32 241 1087.52 251.3 1087.52 263.3C1087.52 279.9 1090.92 292.9 1097.72 302.3C1104.52 311.7 1114.12 316.4 1126.52 316.4C1134.32 316.4 1141.32 314.9 1147.52 311.9C1153.92 308.7 1159.92 303.8 1165.52 297.2V316.1H1161.62C1155.62 324.1 1148.12 330.4 1139.12 335C1130.32 339.6 1121.12 341.9 1111.52 341.9Z" fill="currentColor"/>
+<path d="M35.3104 121C25.2218 191.62 10.0889 242.063 10.0889 297.551C10.0889 316.28 17.5292 334.243 30.7731 347.487C44.0169 360.731 61.9795 368.171 80.7091 368.171C99.4388 368.171 117.401 360.731 130.645 347.487C143.889 334.243 151.329 316.28 151.329 297.551C151.329 242.063 136.196 191.62 126.108 121C105.931 166.399 90.7977 211.797 80.7091 237.019C70.6205 211.797 55.4876 166.399 35.3104 121Z" fill="currentColor" stroke-width="20.1772" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M45.4004 302.595C45.0748 310.448 47.3787 318.185 51.9472 324.581C56.5157 330.977 63.0876 335.666 70.622 337.905" stroke-width="12.6108" stroke-linecap="round" stroke="var(--wm-cut, #000)"/>
+</svg>
+</a>
+    <nav class="main" aria-label="Main">
+      <a href="./" aria-current="page">Home</a>
+      <a href="quick-start">Quick start</a>
+      <a href="https://haas-inc.notion.site/rappid-roadmap" rel="noopener">Roadmap</a>
+      <a href="https://haas-inc.notion.site/424da536af8f8097bb0af678e5bec7de?pvs=105" rel="noopener">Feedback</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="wrap hero">
+    <div>
+      <h1>Print-ready PDFs from Figma.</h1>
+      <p class="lede">rappid turns your frames into PDF/X-4 files in CMYK or grayscale, with trim and bleed boxes, converted on your own computer.</p>
+      <div class="actions">
+        <span class="btn soon" aria-disabled="true">Coming soon to Figma Community</span>
+        <a class="btn" href="quick-start">Quick start</a>
+      </div>
+      <p class="meta">Free Figma plugin. No account, no paid features. Open source (AGPL-3.0).</p>
+    </div>
+    <div class="shot"><picture><source srcset="images/export-light.png" media="(prefers-color-scheme: light)"><img src="images/export.png" width="1120" height="1360" alt="rappid export view with the preset CMYK Europe (FOGRA59) selected"></picture></div>
+  </section>
+
+  <section class="wrap">
+    <div class="reasons">
+      <div class="card">
+        <div class="kicker">Local</div>
+        <h3>Runs on your computer</h3>
+        <p>The conversion happens inside the plugin window. Your designs are not uploaded anywhere, and the plugin does not use the network.</p>
+      </div>
+      <div class="card">
+        <div class="kicker">Black</div>
+        <h3>Pure black for text</h3>
+        <p>Text, fine strokes and crop marks come out as 0/0/0/100. Large black areas stay rich black, and the report names those layers.</p>
+      </div>
+      <div class="card">
+        <div class="kicker">Fast</div>
+        <h3>Seconds, not minutes</h3>
+        <p>A typical page converts in one to two seconds; simple pages are faster. Many frames go into one PDF, or one file per frame in a ZIP.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <h2>What it does</h2>
+    <div class="features">
+      <div class="card"><h3>Create</h3><p>Pages in print size with margins, bleed and crop marks. Each page gets a locked “Trimbox” slice for the final size.</p></div>
+      <div class="card"><h3>Check</h3><p>Final size and bleed in mm, inches and px, the effective resolution of every image, and a print check for low resolution, stacked fills and heavy crops.</p></div>
+      <div class="card"><h3>Export</h3><p>PDF/X-4 with an embedded output profile, TrimBox and BleedBox, optional downsampling. Built-in profiles: FOGRA59, GRACoL 2013, Japan Color 2011 and sGray; other profiles can be loaded from an .icc file.</p></div>
+      <div class="card"><h3>Colors</h3><p>Fixed CMYK values for individual RGB colors, for brand colors or a defined black.</p></div>
+    </div>
+    <div class="gallery">
+      <figure><div class="shot"><img src="images/export-done.png" width="1120" height="1360" alt="Export finished, with a report of pure black objects and the profile used" loading="lazy"></div><figcaption>Every export comes with a short report.</figcaption></figure>
+      <figure><div class="shot"><img src="images/create.png" width="1120" height="1360" alt="Create view with A4 size, bleed and crop marks" loading="lazy"></div><figcaption>Pages in print size, with bleed and crop marks.</figcaption></figure>
+      <figure><div class="shot"><img src="images/check.png" width="1120" height="1360" alt="Print check with a warning for a low-resolution image" loading="lazy"></div><figcaption>The print check finds low-resolution images.</figcaption></figure>
+    </div>
+    <p>Before printing, always check the PDF and ask your print shop for a proof. See the <a href="disclaimer">disclaimer</a>.</p>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <span>© 2026 Haas Holding UG (haftungsbeschränkt)</span>
+    <nav aria-label="Legal">
+      <a href="disclaimer">Disclaimer and terms</a>
+      <a href="privacy">Privacy</a>
+      <a href="licenses">Licenses</a>
+      <a href="legal">Legal notice</a>
+      <a href="https://github.com/hholding/rappid" rel="noopener">Source code</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
